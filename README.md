@@ -1,124 +1,119 @@
+<p align="center">
+  <img width="100%" src="media/velmora-header.png" alt="Velmora — eCommerce Engineering Showcase" />
+</p>
 
-# Velmora
+<h2 align="center">The systems behind a complete online store.</h2>
+<p align="center">A custom Laravel eCommerce application connecting a customer storefront,<br />store administration, relational data and a dedicated web installer.</p>
+<p align="center"><strong>Designed &amp; developed by Sidra DevLab</strong></p>
 
-### Custom eCommerce Platform
+## Technology stack
 
-A database-driven eCommerce application combining a customer storefront, a comprehensive administration system, and an integrated web installer.
+<div align="center">
+<table>
+<tr>
+<td align="center" width="140"><img src="media/php.png" width="64" height="64" alt="PHP" /><br /><strong>PHP</strong><br /><sub>8.4.1+ installer</sub></td>
+<td align="center" width="140"><img src="media/laravel.png" width="64" height="64" alt="Laravel 13" /><br /><strong>Laravel 13</strong><br /><sub>Application framework</sub></td>
+<td align="center" width="140"><img src="media/mysql.png" width="64" height="64" alt="MySQL / MariaDB" /><br /><strong>MySQL / MariaDB</strong><br /><sub>Relational data</sub></td>
+<td align="center" width="140"><img src="media/blade.png" width="64" height="64" alt="Blade" /><br /><strong>Blade</strong><br /><sub>Tailwind CSS &amp; Vite</sub></td>
+</tr>
+</table>
+</div>
 
-![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?style=flat-square&logo=php&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-10.4+-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-Templates-F05340?style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Project gallery
 
----
+<p align="center">Select any image or title to view the complete page.</p>
 
-## Project Overview
+<div align="center">
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="screenshots/01-storefront-home.png"><img src="thumbnails/01-storefront-home.jpg" width="250" alt="Homepage" /><br /><strong>Homepage</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/02-storefront-shop.png"><img src="thumbnails/02-storefront-shop.jpg" width="250" alt="Shop &amp; collections" /><br /><strong>Shop &amp; collections</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/07-product-details.png"><img src="thumbnails/07-product-details.jpg" width="250" alt="Product details" /><br /><strong>Product details</strong></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="screenshots/08-shopping-cart.png"><img src="thumbnails/08-shopping-cart.jpg" width="250" alt="Shopping cart" /><br /><strong>Shopping cart</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/09-checkout.png"><img src="thumbnails/09-checkout.jpg" width="250" alt="Checkout" /><br /><strong>Checkout</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/03-admin-dashboard.png"><img src="thumbnails/03-admin-dashboard.jpg" width="250" alt="Admin dashboard" /><br /><strong>Admin dashboard</strong></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="screenshots/04-admin-products.png"><img src="thumbnails/04-admin-products.jpg" width="250" alt="Product management" /><br /><strong>Product management</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/05-admin-inventory.png"><img src="thumbnails/05-admin-inventory.jpg" width="250" alt="Inventory management" /><br /><strong>Inventory management</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="screenshots/06-admin-orders.png"><img src="thumbnails/06-admin-orders.jpg" width="250" alt="Order management" /><br /><strong>Order management</strong></a></td>
+</tr>
+</table>
+</div>
 
-Velmora is a custom eCommerce application designed to manage online retail operations through a unified platform.
+<p align="center"><sub>Offline-rendered previews based on original application templates, assets and demonstration data. These are not captures of a running installation.</sub></p>
 
-The project combines storefront functionality, backend business logic, database architecture, administrative workflows, and a dedicated installation system.
+## From storefront to store operations
 
-**Project focus:** Backend development, database engineering, application architecture, and eCommerce operations.
+Velmora brings online shopping, store administration and installation into one database-driven application. The project focuses on practical commerce workflows and backend engineering.
 
-## Application Capabilities
+### Customer storefront
 
-| Storefront | Administration |
-| :--- | :--- |
-| Product catalog & collections | Product & variant management |
-| Search & navigation | Inventory management |
-| Shopping cart & checkout | Order management |
-| Customer accounts | Customer management |
-| Wishlist & product reviews | Analytics & reporting |
-| Order history | Content management |
+**Product catalog · Search & collections · Shopping cart · Checkout**  
+Product details, customer accounts, order history, wishlists and product reviews are represented in the application source.
 
-## Engineering Highlights
+### Store administration
 
-### 01. Custom Application Architecture
+**Products & variants · Inventory · Orders · Customers**  
+The administration system includes store management, invoices, fulfillment, analytics, content, menus and homepage sections.
 
-A customized Laravel directory structure that separates public web entry points from the core application.
+### Backend engineering
 
-### 02. Database Engineering
+**Business logic · Relational database · Authentication & access control**  
+Laravel controllers, models and database schemas support the store's operations. The source includes administrator middleware, authenticator-based MFA and rate limiting.
 
-Relational database architecture supporting products, variants, orders, customers, inventory, and store operations.
+### Installation and deployment
 
-### 03. Backend Development
+**Web installer · Database initialization · Demo data**  
+A dedicated installation wizard prepares an empty database and creates the initial administrator. Optional demonstration data supports sample stores.
 
-Application controllers, models, business logic, administrative workflows, and database-driven functionality.
+## Application architecture
 
-### 04. Application Security
+> Public web entry points are separated from the Laravel application under `core/`.
 
-Authentication, administrator access control, authenticator-based MFA, and request rate limiting.
-
-### 05. Integrated Web Installer
-
-A dedicated installation wizard designed to configure the database and create the initial administrator account.
-
-### 06. Demo Data Management
-
-Optional sample data installation for demonstrating storefront functionality and administrative workflows.
-
-## System Architecture
+<p align="center"><strong>Storefront &amp; Admin &nbsp; → &nbsp; Laravel Core &nbsp; → &nbsp; MariaDB</strong></p>
 
 ```text
-Velmora
-│
-├── index.php           Application entry
-├── install.php         Web installer
-├── .htaccess           Routing & protection
-│
+velmora/
+├── index.php        Application entry point
+├── install.php      Web installation wizard
+├── .htaccess        Routing and access rules
 └── core/
-    ├── app/            Business logic
-    ├── bootstrap/      Application bootstrap
-    ├── config/         Configuration
-    ├── database/       Schema & demo data
-    ├── public/         Frontend assets
-    ├── resources/      Views & templates
-    ├── routes/         Application routes
-    └── storage/        Application storage
+    ├── app/         Controllers, models and business logic
+    ├── database/    Schema, migrations and demo data
+    ├── resources/   Blade views and frontend source
+    ├── routes/      Application routes
+    └── public/      Compiled frontend assets
 ```
 
-## Technology Stack
+## Technical details
 
 | Layer | Technology |
 | :--- | :--- |
-| Backend | PHP 8.4.1+, Laravel 13 |
-| Database | MariaDB 10.4.32+, MySQL-compatible database layer |
-| Template Engine | Laravel Blade |
-| Frontend | HTML, CSS, JavaScript |
-| Styling | Tailwind CSS 4 |
-| Build Tools | Vite, Composer |
+| Backend | PHP 8.4.1+ installer, Laravel 13 |
+| Database | MariaDB 10.4.32+, MySQL-compatible layer |
+| Frontend | Blade, HTML, CSS, JavaScript, Tailwind CSS 4 |
+| Tooling | Composer, Vite |
 | Deployment | Apache / LiteSpeed |
 
-## Project Gallery
+## Project status
 
-Actual application screenshots will be added to demonstrate the storefront, administration panel, inventory management, order workflows, and installation wizard.
-
-## Development Scope
-
-- Backend architecture and development
-- Database design and management
-- eCommerce business logic
-- Storefront and administration interfaces
-- Authentication and access control
-- Installation and deployment workflows
-
-## Project Status
-
-The application source contains the documented modules. Full runtime verification and security auditing are pending.
-
-## Source Availability
-
-Velmora is a proprietary software project.
-
-This repository serves as a public engineering showcase. The complete application source code is maintained in a private repository.
+This repository is a public engineering showcase. The complete proprietary application source remains private. The described modules are present in the source; full runtime verification and security auditing are pending. No open-source license is granted here.
 
 ---
 
-## Developer
+<h2 align="center">Let's work together</h2>
+<p align="center">Need a custom backend, eCommerce application or help with an existing system?<br />Get in touch with <a href="https://github.com/SidraDevLab"><strong>Sidra DevLab</strong></a>.</p>
 
-**Sidra DevLab**
+<div align="center">
+<table>
+<tr>
+<td align="center" width="210"><a href="https://www.fiverr.com/s/jyo2807"><img src="media/fiverr.png" width="42" height="42" alt="Fiverr" /><br /><strong>Hire me on Fiverr</strong></a><br /><sub>Freelance services</sub></td>
+<td align="center" width="210"><a href="https://www.linkedin.com/in/sidra-abdul-aziz/"><img src="media/linkedin.png" width="42" height="42" alt="LinkedIn" /><br /><strong>Connect on LinkedIn</strong></a><br /><sub>Professional networking</sub></td>
+</tr>
+</table>
+</div>
 
-Backend Developer — PHP, Laravel & MySQL
-
-[GitHub](https://github.com/SidraDevLab) · [Fiverr](https://www.fiverr.com/s/jyo2807) · [LinkedIn](https://www.linkedin.com/in/sidra-abdul-aziz/)
+<p align="center"><strong>Learn. Build. Debug. Innovate.</strong></p>
