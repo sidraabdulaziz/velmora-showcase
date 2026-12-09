@@ -1,8 +1,5 @@
-<p align="center">
-  <img width="100%" src="media/velmora-header.png" alt="Velmora — eCommerce Engineering Showcase" />
-</p>
-
-<h2 align="center">The systems behind a complete online store.</h2>
+<h1 align="center">Velmora</h1>
+<h3 align="center">Custom eCommerce Platform</h3>
 <p align="center">A custom Laravel eCommerce application connecting a customer storefront,<br />store administration, relational data and a dedicated web installer.</p>
 <p align="center"><strong>Designed &amp; developed by Sidra DevLab</strong></p>
 
@@ -13,7 +10,7 @@
 <tr>
 <td align="center" width="140"><img src="media/php.png" width="64" height="64" alt="PHP" /><br /><strong>PHP</strong><br /><sub>8.4.1+ installer</sub></td>
 <td align="center" width="140"><img src="media/laravel.png" width="64" height="64" alt="Laravel 13" /><br /><strong>Laravel 13</strong><br /><sub>Application framework</sub></td>
-<td align="center" width="140"><img src="media/mysql.png" width="64" height="64" alt="MySQL / MariaDB" /><br /><strong>MySQL / MariaDB</strong><br /><sub>Relational data</sub></td>
+<td align="center" width="140"><img src="media/mysql.png" width="64" height="64" alt="MySQL" /><br /><strong>MySQL</strong><br /><sub>Relational data</sub></td>
 <td align="center" width="140"><img src="media/blade.png" width="64" height="64" alt="Blade" /><br /><strong>Blade</strong><br /><sub>Tailwind CSS &amp; Vite</sub></td>
 </tr>
 </table>
@@ -73,7 +70,7 @@ A dedicated installation wizard prepares an empty database and creates the initi
 
 > Public web entry points are separated from the Laravel application under `core/`.
 
-<p align="center"><strong>Storefront &amp; Admin &nbsp; → &nbsp; Laravel Core &nbsp; → &nbsp; MariaDB</strong></p>
+<p align="center"><strong>Storefront &amp; Admin &nbsp; → &nbsp; Laravel Core &nbsp; → &nbsp; MySQL</strong></p>
 
 ```text
 velmora/
@@ -93,7 +90,7 @@ velmora/
 | Layer | Technology |
 | :--- | :--- |
 | Backend | PHP 8.4.1+ installer, Laravel 13 |
-| Database | MariaDB 10.4.32+, MySQL-compatible layer |
+| Database | MySQL-compatible database layer (Laravel MySQL driver; MySQL server compatibility not yet verified) |
 | Frontend | Blade, HTML, CSS, JavaScript, Tailwind CSS 4 |
 | Tooling | Composer, Vite |
 | Deployment | Apache / LiteSpeed |
