@@ -1,0 +1,5 @@
+# Velmora — interface preview gallery
+
+These full-page captures were rendered in Chromium at a 1440-pixel viewport width from the original Velmora Blade views, bundled styles, local image assets and demo catalogue data in velmora(5).zip. They are offline interface previews, not screenshots from an installed or fully tested Laravel application. No new UI design was substituted.
+
+The preview adapter supplies view data without MariaDB. Demo dates are reconstructed from the bundled relative timestamps with a December 10, 2026 base date. Customer display names in orders are replaced with anonymous demo labels. Cart and checkout use a demonstration basket containing two actual catalogue products and their variant prices; no transaction was placed. Routing, authentication, live integrations and server-side behavior were not executed. Pagination and report views are captured in their initial display state. Installer, customer management and analytics detail views are not included in this batch. Do not describe these images as evidence of live functionality. Review all public content and asset rights before publishing.
