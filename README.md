@@ -1,7 +1,7 @@
 <h1 align="center">Velmora</h1>
 <h3 align="center">Custom eCommerce Platform</h3>
 <p align="center">A custom Laravel eCommerce application connecting a customer storefront,<br />store administration, relational data and a dedicated web installer.</p>
-<p align="center"><strong>Designed &amp; developed by Sidra DevLab</strong></p>
+<p align="center"><strong>Designed &amp; developed by Sidra Aziz</strong></p>
 
 ## Technology stack
 
@@ -102,7 +102,7 @@ This repository is a public engineering showcase. The complete proprietary appli
 ---
 
 <h2 align="center">Let's work together</h2>
-<p align="center">Need a custom backend, eCommerce application or help with an existing system?<br />Get in touch with <a href="https://github.com/SidraDevLab"><strong>Sidra DevLab</strong></a>.</p>
+<p align="center">Need a custom backend, eCommerce application or help with an existing system?<br />Get in touch with <a href="https://github.com/sidraabdulaziz"><strong>Sidra Aziz</strong></a>.</p>
 
 <div align="center">
 <table>
